@@ -1,3 +1,4 @@
+;; -*- lexical-binding: t; -*-
 (global-font-lock-mode t)
 (menu-bar-mode -1)  ;; メニューバーを非表示にする
 
@@ -20,7 +21,6 @@
 (setq auto-save-default nil)
 (setq make-backup-files nil)
 (define-key global-map [?¥] [?\\])
-(global-set-key "\C-x;" 'ns-toggle-fullscreen) ;; for Cocoa Emacs
 (column-number-mode t)
 (setq-default show-trailing-whitespace t) ;; 行末space
 (add-hook 'font-lock-mode-hook ;; 全角space highlight

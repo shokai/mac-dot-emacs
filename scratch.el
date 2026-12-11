@@ -1,4 +1,4 @@
-
+;; -*- lexical-binding: t; -*-
 (defun html-quote (start end)
   "選択範囲の「< > & 」と引用符記号「\"」をエスケープする"
   (interactive "r")
